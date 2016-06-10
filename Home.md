@@ -12,7 +12,7 @@
 * Testing
 * Release
 
-A list of known bugs can be found at: 
+A list of known bugs can be found at: [Bug Tracker](https://docs.google.com/document/d/12Z9G75ry38TlMqqh302hC0HbKdGSM1sky_AxZAGtO_U/edit?usp=sharing)
 
 The app will be very bare bones and very lackluster cosmetic wise on release, as I learn the app will be innovated
 and renovated as much as possible.
