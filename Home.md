@@ -2,15 +2,15 @@
 
 # Version Number: Alpha v3
 
-Road map to Launch, the following items are slated to be in the first launch:
-User Validation (basic) (done on 6-8-16)
-km/Euro option (done 6-8-16)
-Welcome Screen
-FAQ
-Cleaning and prettying up
-Name
-Testing
-Release
+### Road map to Launch, the following items are slated to be in the first launch:
+* User Validation (basic) (done on 6-8-16)
+* km/Euro option (done 6-8-16)
+* Welcome Screen
+* FAQ
+* Cleaning and prettying up
+* Name
+* Testing
+* Release
 
 A list of known bugs can be found at: 
 
