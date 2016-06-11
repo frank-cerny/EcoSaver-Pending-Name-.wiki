@@ -5,7 +5,7 @@
 ### Road map to Launch, the following items are slated to be in the first launch:
 * User Validation (basic) (done on 6-8-16)
 * km/Euro option (done 6-8-16)
-* Welcome Screen
+* Welcome Screen (done 6-10-16)
 * FAQ
 * Cleaning and prettying up
 * Name
