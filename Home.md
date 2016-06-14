@@ -6,7 +6,7 @@
 * User Validation (basic) (done on 6-8-16)
 * km/Euro option (done 6-8-16)
 * Welcome Screen (done 6-10-16)
-* FAQ
+* FAQ (done 6-13-16)
 * Cleaning and prettying up
 * Name
 * Testing
