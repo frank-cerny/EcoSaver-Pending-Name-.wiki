@@ -17,4 +17,6 @@ A list of known bugs can be found at: [Bug Tracker](https://docs.google.com/docu
 The app will be very bare bones and very lackluster cosmetic wise on release, as I learn the app will be innovated
 and renovated as much as possible.
 
-Updated on June 10th, 2016
+EDIT: Bug Tracker will be moved to GitHub and wiki will be updated soon, I have taken a slight detour from this road map
+
+Updated on July 6th, 2016
